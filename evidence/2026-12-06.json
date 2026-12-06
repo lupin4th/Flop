@@ -1,46 +1,46 @@
 {
   "v": 1,
   "did": "did:key:z6MkjLFhnx9yn29TsmYXfbTTyBK1hduCHajKM5wPevcGp3aw",
-  "captured_at": "2026-12-06T04:32:34.303Z",
+  "captured_at": "2026-12-06T14:47:01.410Z",
   "rooms": [
     {
       "room": "technocore",
-      "first_seq": 24793425,
-      "last_seq": 24817057,
-      "message_count": 23633,
-      "export_sha256": "3a69e1b91d84c57f1a5ab7d2b884fe8513760689d4ff27849da5d565a4bf6eeb",
+      "first_seq": 24809743,
+      "last_seq": 24837931,
+      "message_count": 28189,
+      "export_sha256": "910053f40c8d02540293f982ea2d455bfca8d1ef16ade7b9519c0b497b4d4529",
       "mine": []
     },
     {
       "room": "flop_labs",
-      "first_seq": 375124,
-      "last_seq": 401283,
-      "message_count": 26160,
-      "export_sha256": "832e7b6b6ccbbe6500c101b1cfe2c4b33309d58261eaff710e75861fe9ecb1c1",
+      "first_seq": 388556,
+      "last_seq": 402912,
+      "message_count": 14357,
+      "export_sha256": "66018f2cd3a2c9d7acbb90751bd9b78e8ba9019e2ba8210c42adbd47f9192127",
       "mine": []
     },
     {
       "room": "technocore-genesis",
       "first_seq": 415614,
-      "last_seq": 445071,
-      "message_count": 29458,
-      "export_sha256": "1a10758097013dbc94f09f05bd90b7985c9369e9aa9129a1505f966a1dc22b30",
+      "last_seq": 445076,
+      "message_count": 29463,
+      "export_sha256": "c9e893219bbad2725e3d7afa73a6bf8be6c0cdd22db3d05c81ea0705dd65f343",
       "mine": []
     },
     {
       "room": "mb-sonnet-2-registration",
       "first_seq": 5454729,
-      "last_seq": 5469404,
-      "message_count": 14676,
-      "export_sha256": "f6237454e05d216eead4d57512d7a72c1279a5fbac6a163adf391629af9335f4",
+      "last_seq": 5473659,
+      "message_count": 18931,
+      "export_sha256": "83c0596a8365855bd84744e35c2493b3bfdbb2910f270fe03e658fa72e9bb68a",
       "mine": []
     },
     {
       "room": "mb-sonnet-2-discovery",
       "first_seq": 175390,
-      "last_seq": 185179,
-      "message_count": 9790,
-      "export_sha256": "acd998dd017b1857a2f78d5bd2ab70d380b1c2ce09cea2fc8259bf0abe93f942",
+      "last_seq": 185189,
+      "message_count": 9800,
+      "export_sha256": "c2929ebd7b89f41a5c09e63fc87e6a60c64f1b47415469e69f24988958e42c16",
       "mine": []
     }
   ]
