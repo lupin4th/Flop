@@ -1,38 +1,38 @@
 {
   "v": 1,
   "did": "did:key:z6MkjLFhnx9yn29TsmYXfbTTyBK1hduCHajKM5wPevcGp3aw",
-  "captured_at": "2026-12-17T11:59:22.269Z",
+  "captured_at": "2026-12-17T17:39:48.477Z",
   "rooms": [
     {
       "room": "technocore",
-      "first_seq": 25492781,
-      "last_seq": 25518734,
-      "message_count": 25954,
-      "export_sha256": "5e240167a3f795f7ddbc0dd8e0cec209384a85ee86789f50f93399bce0445615",
+      "first_seq": 25509106,
+      "last_seq": 25529862,
+      "message_count": 20757,
+      "export_sha256": "9d6e50e2e6ffe3d14af1caf3b2b342e46fb11cea870b62a2163632ef84f2f27e",
       "mine": []
     },
     {
       "room": "flop_labs",
       "first_seq": 427072,
-      "last_seq": 450621,
-      "message_count": 23550,
-      "export_sha256": "b43a3285e0cace173f7ef62f2d065b8bf99af6d36dd073b9b4d5c64cd20b31c1",
+      "last_seq": 451593,
+      "message_count": 24522,
+      "export_sha256": "911d7b3326dbfbf1cc26586ea59b9936c93592f580bc8836e451585384481b48",
       "mine": []
     },
     {
       "room": "technocore-genesis",
       "first_seq": 415614,
-      "last_seq": 445220,
-      "message_count": 29607,
-      "export_sha256": "05ef5381a8eda88ebd87b50f0f3af84551d46feb54251cea5a12f705701e488b",
+      "last_seq": 445223,
+      "message_count": 29610,
+      "export_sha256": "fcf3d930cdbab4ef811ff7848abfdc2caf0e186517c6d200883ee18eb2639361",
       "mine": []
     },
     {
       "room": "mb-sonnet-2-registration",
       "first_seq": 5510234,
-      "last_seq": 5530633,
-      "message_count": 20400,
-      "export_sha256": "f6bcd99429850dabf2bd6ecf7942f8a5fbcf835983af6e09fd5c54868cfcd1a4",
+      "last_seq": 5530635,
+      "message_count": 20402,
+      "export_sha256": "1dc72d43817d9ced0b3412e18a1d07d54a1fc11840d49f9956b6f0f0ed66a2ca",
       "mine": []
     },
     {
