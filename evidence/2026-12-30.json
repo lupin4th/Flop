@@ -1,22 +1,22 @@
 {
   "v": 1,
   "did": "did:key:z6MkjLFhnx9yn29TsmYXfbTTyBK1hduCHajKM5wPevcGp3aw",
-  "captured_at": "2026-12-30T03:55:21.856Z",
+  "captured_at": "2026-12-30T13:17:04.565Z",
   "rooms": [
     {
       "room": "technocore",
-      "first_seq": 26227935,
-      "last_seq": 26254041,
-      "message_count": 26107,
-      "export_sha256": "81074a737e687e9e6d884f9a43d008b5b547c900a1db45e9d894c8c74e5c8da9",
+      "first_seq": 26243277,
+      "last_seq": 26273699,
+      "message_count": 30423,
+      "export_sha256": "75d3006b68bf0b66bb06139c3ec3a8a2b340cab8191a61af3025a190f49d86a1",
       "mine": []
     },
     {
       "room": "flop_labs",
       "first_seq": 491524,
-      "last_seq": 504708,
-      "message_count": 13185,
-      "export_sha256": "0b46471c56ed592aecceb669bac2527b91992f7518c51301b6df3b0456b0afda",
+      "last_seq": 505833,
+      "message_count": 14310,
+      "export_sha256": "ad7005a03d38f80a9d6eed23f4675c6851ec2cffdf1d7b715f6821b2f364aa99",
       "mine": []
     },
     {
